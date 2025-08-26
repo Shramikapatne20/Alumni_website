@@ -1,0 +1,50 @@
+# Ignore Visual Studio folder
+.vs/
+
+# Ignore build results (applies inside all project folders)
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+TestResults/
+
+# ASP.NET generated folders
+[Aa]pp_Data/
+
+# Database & cache files
+*.Cache
+*.dbmdl
+*.bak
+*.ldf
+*.mdf
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet packages
+*.nupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+
+# Log and temp files
+*.log
+*.tlog
+*.tmp
+*.temp
+
+# Publish profiles
+*.Publish.xml
+*.pubxml
+*.publishproj
+
+# IDE specific
+_ReSharper*/
+*.DotSettings
+.idea/
+.vscode/
